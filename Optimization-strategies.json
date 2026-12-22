@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "repository": "crypto",
+  "status": "requirements documented; implementation and verification pending",
+  "domainPolicy": {
+    "legacy": "usman.digital",
+    "replacement": "usman.website",
+    "preserveUnrelatedDomains": true
+  },
+  "indexingPolicy": "Only public pages; exclude private dashboards, admin, authenticated routes and sensitive data. Enforce authentication independently of robots.txt.",
+  "strategies": {
+    "SEO": [
+      "Unique descriptive titles and meta descriptions",
+      "Logical H1/H2/H3 hierarchy",
+      "Descriptive image alt text; empty alt for decorative images",
+      "robots.txt and XML sitemap for public canonical pages",
+      "Relevant internal links and canonical URLs"
+    ],
+    "AEO": [
+      "Relevant visible FAQ with H3 questions",
+      "Concise self-contained factual answers"
+    ],
+    "AIO": [
+      "Consistent accurate messaging across public pages",
+      "Semantic HTML and accessible names for controls"
+    ],
+    "GEO": [
+      "Specific evidence-based content",
+      "Real author, publication date, original insights and credible references where applicable",
+      "Clear attributable explanations"
+    ],
+    "LLMO": [
+      "Valid JSON-LD matching visible content and appropriate schema type",
+      "Consistent verified brand name, URL, services and location"
+    ]
+  },
+  "verification": [
+    "Build and test application",
+    "Validate metadata and structured data",
+    "Check sitemap and robots rules",
+    "Audit accessibility and links",
+    "Verify deployed canonical URLs"
+  ]
+}

@@ -3,9 +3,8 @@
   "repository": "crypto",
   "status": "requirements documented; implementation and verification pending",
   "domainPolicy": {
-    "legacy": "usman.digital",
-    "replacement": "usman.website",
-    "preserveUnrelatedDomains": true
+    "preserveUnrelatedDomains": true,
+    "current": "usman.website"
   },
   "indexingPolicy": "Only public pages; exclude private dashboards, admin, authenticated routes and sensitive data. Enforce authentication independently of robots.txt.",
   "strategies": {

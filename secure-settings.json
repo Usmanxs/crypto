@@ -2,9 +2,8 @@
   "schemaVersion": 1,
   "repository": "crypto",
   "domainMigration": {
-    "from": "usman.digital",
-    "to": "usman.website",
-    "status": "source audit pending"
+    "target": "usman.website",
+    "preserveUnrelatedDomains": true
   },
   "implementationStatus": "not verified; policy file does not enforce controls",
   "controls": {
